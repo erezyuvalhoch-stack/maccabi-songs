@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071c45">
+<title>הקול הצהוב — שירי מכבי תל אביב</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800;900&display=swap');
+:root{--navy:#071c45;--blue:#124bb5;--yellow:#ffd22f;--paper:#f6f7fa;--ink:#101828;--muted:#697386;--line:#e5e9f0;--white:#fff;--green:#16855b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Heebo,"Arial",sans-serif;line-height:1.55}
+a{color:inherit}.topbar{height:64px;background:#061638;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 max(22px,calc((100vw - 1180px)/2));border-bottom:1px solid #ffffff1e}.brand{display:flex;align-items:center;gap:11px;font-weight:800}.crest{height:38px;width:38px;border:2px solid var(--yellow);border-radius:50%;display:grid;place-items:center;color:var(--yellow);font-size:12px;font-weight:900;letter-spacing:-1px}.topnav{display:flex;gap:24px;color:#d8e2f8;font-size:14px}.topnav a{text-decoration:none}.topnav a:hover{color:var(--yellow)}
+.hero{background:radial-gradient(ellipse at 75% 0%,#174ba0 0,transparent 38%),linear-gradient(115deg,#071638 15%,#0d2b61 100%);color:#fff;position:relative;overflow:hidden;padding:76px 22px 58px}.hero:after{content:"מכבי";position:absolute;left:-20px;bottom:-115px;color:#ffffff08;font-size:260px;font-weight:900;pointer-events:none}.hero-inner{max-width:1180px;margin:auto;position:relative;z-index:1}.eyebrow{color:var(--yellow);font-weight:700;font-size:13px;letter-spacing:.06em}.hero h1{font-size:clamp(40px,6.5vw,76px);line-height:1.04;margin:13px 0 18px;font-weight:900;letter-spacing:-.04em}.hero h1 span{color:var(--yellow)}.hero p{margin:0;color:#d4def1;font-size:18px;max-width:600px}.hero-bottom{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:30px}.hero-btn{background:var(--yellow);color:var(--navy);padding:12px 19px;border-radius:9px;text-decoration:none;font-weight:800;box-shadow:0 5px 20px #0003}.hero-btn:hover{transform:translateY(-1px)}.ghost{color:#fff;text-decoration:none;font-weight:600;padding:10px 6px}
+.wrap{max-width:1180px;margin:auto;padding:0 22px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:-24px;position:relative;z-index:2}.stat{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 20px;box-shadow:0 8px 24px #10264f0a}.stat strong{font-size:22px;color:var(--blue);display:block;line-height:1.2}.stat span{font-size:13px;color:var(--muted)}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin:44px 0 17px}.section-head h2{margin:0;font-size:28px;letter-spacing:-.03em}.section-head p{margin:5px 0 0;color:var(--muted);font-size:14px}.controls{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}.searchbox{position:relative;flex:1 1 280px}.searchbox input{width:100%;height:48px;border:1px solid var(--line);border-radius:10px;background:white;padding:0 44px 0 14px;font:inherit;outline:none}.searchbox input:focus{border-color:var(--blue);box-shadow:0 0 0 3px #124bb51a}.searchicon{position:absolute;right:15px;top:12px;color:#7d8796}.select{height:48px;border:1px solid var(--line);border-radius:10px;background:white;padding:0 15px;font:inherit;color:var(--ink);min-width:145px}.count{align-self:center;color:var(--muted);font-size:13px;min-width:105px;text-align:left}
+.songs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;padding-bottom:32px}.song{background:var(--white);border:1px solid var(--line);border-radius:13px;padding:17px;transition:.18s;min-height:151px;display:flex;flex-direction:column}.song:hover{transform:translateY(-2px);border-color:#b7c8e9;box-shadow:0 9px 24px #10264f0c}.song-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.song h3{font-size:17px;line-height:1.3;margin:0;font-weight:800}.era{display:inline-flex;background:#edf3ff;color:#17489d;border-radius:99px;font-size:11px;font-weight:700;padding:3px 9px;margin-top:9px}.actions{display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:15px}.listen{border:0;background:var(--navy);color:white;border-radius:8px;padding:8px 12px;text-decoration:none;font-size:13px;font-weight:700;display:inline-flex;gap:7px;align-items:center}.listen:hover{background:var(--blue)}.heart{border:1px solid var(--line);background:#fff;border-radius:8px;width:36px;height:34px;font-size:17px;cursor:pointer;color:#99a1ad}.heart.saved{color:#e3455b;background:#fff3f5;border-color:#ffd1d8}.source-tag{font-size:11px;color:#828c9c;margin-right:auto}
+.listen{cursor:pointer;font-family:inherit}.listen:disabled{background:#e6e9ef;color:#737d8d;cursor:not-allowed}.player{margin-top:12px;aspect-ratio:16/9;background:#071c45;border-radius:9px;overflow:hidden}.player iframe{width:100%;height:100%;border:0}
+.empty{display:none;text-align:center;background:white;border:1px dashed #cbd3df;border-radius:13px;padding:35px;color:var(--muted);grid-column:1/-1}.empty b{display:block;color:var(--ink);font-size:18px;margin-bottom:5px}
+.note{background:#fff9df;border:1px solid #f3e3a6;border-radius:13px;padding:17px 19px;margin:12px 0 45px;color:#564819;font-size:14px}.note strong{color:#302607}.sources{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}.sources a{color:#17489d;font-weight:700;text-underline-offset:3px}.footer{background:#061638;color:#c4cee1;padding:26px 22px;font-size:13px}.footer-inner{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.footer strong{color:#fff}
+@media(max-width:850px){.songs{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding-top:60px}.topnav{gap:13px}}
+@media(max-width:560px){.topnav a:not(:last-child){display:none}.hero{padding:52px 18px 48px}.hero p{font-size:16px}.wrap{padding:0 16px}.stats{gap:7px}.stat{padding:12px 10px}.stat strong{font-size:19px}.stat span{font-size:11px}.songs{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column;margin-top:35px}.select{flex:1;min-width:0}.count{width:100%;text-align:right}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="brand"><div class="crest">MTA</div><span>הקול הצהוב</span></div><nav class="topnav"><a href="#songs">השירים</a><a href="#about">על הארכיון</a><a href="https://www.maccabi-tlv.co.il/" target="_blank" rel="noreferrer">אתר המועדון ↗</a></nav></header>
+<main>
+<section class="hero"><div class="hero-inner"><div class="eyebrow">צהוב עולה · מאז ומתמיד</div><h1>השירים שלנו.<br><span>הקול של מכבי.</span></h1><p>אוסף שירי היציע של מכבי תל אביב — הקלאסיקות, השירים שמלווים אותנו והשירים החדשים. בחרו שיר והמשיכו להאזנה.</p><div class="hero-bottom"><a class="hero-btn" href="#songs">לכל השירים <span aria-hidden="true">↓</span></a><a class="ghost" href="https://www.maccabi-tlv.co.il/המועדון/על-המועדון/שירים-מהיציע/" target="_blank" rel="noreferrer">לארכיון הרשמי של המועדון ↗</a></div></div></section>
+<div class="wrap"><section class="stats" aria-label="על האוסף"><div class="stat"><strong id="total">27</strong><span>שירים באוסף</span></div><div class="stat"><strong>צהוב כחול</strong><span>הצבעים שלנו, הקול שלנו</span></div><div class="stat"><strong id="savedCount">0</strong><span>שירים ששמרת</span></div></section>
+<section id="songs"><div class="section-head"><div><h2>ספר השירים</h2><p>מחפשים שיר מסוים? אפשר לחפש לפי שם או לסנן לפי סוג.</p></div></div><div class="controls"><label class="searchbox"><span class="searchicon" aria-hidden="true">⌕</span><input id="search" type="search" placeholder="חיפוש שיר..." aria-label="חיפוש שיר"></label><select id="filter" class="select" aria-label="סינון לפי סוג"><option value="all">כל השירים</option><option value="classic">קלאסיקות</option><option value="stand">מהיציע</option><option value="anthem">המנונים</option></select><select id="sort" class="select" aria-label="מיון שירים"><option value="default">סדר האוסף</option><option value="az">א׳ עד ת׳</option><option value="saved">השמורים שלי</option></select><span class="count" id="count"></span></div><div class="songs" id="songsGrid" aria-live="polite"></div><div class="empty" id="empty"><b>לא מצאנו את השיר</b>נסו מילה אחרת או בחרו סינון אחר.</div></section>
+<section id="about" class="note"><strong>על האוסף:</strong> נגן של שיר זמין בתוך הכרטיס כשיש לו סרטון מתאים. בשירים שאין להם עדיין הקלטה מזוהה, הנגן יופיע בהמשך כשנמצא מקור מתאים. האתר לא מעביר אותך לחיפוש ביוטיוב.<div class="sources"><a href="https://www.maccabi-tlv.co.il/המועדון/על-המועדון/שירים-מהיציע/" target="_blank" rel="noreferrer">שירים מהיציע — אתר מכבי תל אביב ↗</a><a href="https://www.maccabipedia.co.il/קטגוריה:שירים" target="_blank" rel="noreferrer">לארכיון המלא במכביפדיה ↗</a></div></section></div>
+</main><footer class="footer"><div class="footer-inner"><span><strong>הקול הצהוב</strong> · אוסף שירי אוהדים למכבי תל אביב</span><span>באהבה לצהוב כחול 💛💙</span></div></footer>
+<script>
+const songs=[
+ {title:"אומרים שהנשמה תמיד מחפשת",type:"stand",tag:"מהיציע"},
+ {title:"אין דבר יותר חשוב ממך",type:"stand",tag:"מהיציע"},
+ {title:"אין שום דבר שאני אוהב יותר",type:"stand",tag:"מהיציע"},
+ {title:"אני אוהב אותך כל כך מכבי",type:"classic",tag:"קלאסיקה"},
+ {title:"אני לא מבין איך זה קרה",type:"stand",tag:"מהיציע"},
+ {title:"אני צועק בכל העיר",type:"stand",tag:"מהיציע"},
+ {title:"הכל בשביל מכבי",type:"classic",tag:"קלאסיקה"},
+ {title:"הם אומרים שנדפקתי",type:"stand",tag:"מהיציע"},
+ {title:"הנה זה מגיע",type:"stand",tag:"מהיציע"},
+ {title:"הסיפור שלנו מתחיל",type:"stand",tag:"מהיציע"},
+ {title:"התופים נותנים ת׳קצב",type:"stand",tag:"מהיציע"},
+ {title:"חבורת משוגעים",type:"classic",tag:"קלאסיקה"},
+ {title:"כל השבוע מחכה",type:"stand",tag:"מהיציע"},
+ {title:"כל חיי",type:"classic",tag:"קלאסיקה"},
+ {title:"כל פעם מחדש אני בא אלייך",type:"stand",tag:"מהיציע"},
+ {title:"לכל החיים אני שלך",type:"stand",tag:"מהיציע"},
+ {title:"לכל מקום שאת צועדת",type:"classic",tag:"קלאסיקה"},
+ {title:"לספר אני הגעתי",type:"stand",tag:"מהיציע"},
+ {title:"מי כמוך באלים (ערב עירוני)",type:"classic",tag:"קלאסיקה"},
+ {title:"מכבי זה אצלי בלב",type:"anthem",tag:"המנון יציע"},
+ {title:"מכבי שלנו (1976/77)",type:"anthem",tag:"המנון · 1976/77"},
+ {title:"מכבי תל אביב בסתיו ובאביב (2002/03)",type:"anthem",tag:"שיר אליפות · 2002/03"},
+ {title:"דאלה בוקה (אני אוהב אותך כל כך מכבי)",type:"classic",tag:"קלאסיקה"},
+ {title:"הנשמה הצהובה שלי (גביע 2000/01)",type:"anthem",tag:"שיר גביע · 2000/01"},
+ {title:"כולם מכבי תל אביב (2014/15)",type:"anthem",tag:"שיר אליפות · 2014/15"},
+ {title:"מרגיש את זה (מכבי תל אביב אלופה)",type:"anthem",tag:"שיר אליפות · 2012/13"},
+ {title:"צהוב עולה זה מכבי (2018/19)",type:"anthem",tag:"שיר אליפות · 2018/19"},
+ {title:"יש אליפות למכבי (2023/24)",type:"anthem",tag:"שיר אליפות · 2023/24"},
+ {title:"תנו כבוד לאלופה",type:"anthem",tag:"שיר אליפות"},
+ {title:"לאלופה נריע",type:"anthem",tag:"שיר אליפות"},
+ {title:"מכבי מכבי תל אביב (2002/03)",type:"anthem",tag:"המנון · 2002/03"},
+ {title:"מילדותי אני אוהב אותך מכבי",type:"classic",tag:"קלאסיקה"},
+ {title:"רק אותך מכבי תל אביב אני אוהב",type:"classic",tag:"קלאסיקה"},
+ {title:"מכבי כישפת אותי",type:"classic",tag:"קלאסיקה"},
+ {title:"צהוב עולה (אתניקס, 2012/13)",type:"anthem",tag:"שיר אליפות · 2012/13"},
+ {title:"נמס ממך",type:"stand",tag:"מהיציע"},
+ {title:"סוף סוף את כאן",type:"stand",tag:"מהיציע"},
+ {title:"צהוב כחול",type:"classic",tag:"קלאסיקה"},
+ {title:"צהוב עכשיו",type:"classic",tag:"קלאסיקה"},
+ {title:"רוב השעות",type:"stand",tag:"מהיציע"},
+ {title:"רכבת לילה לקהיר",type:"classic",tag:"קלאסיקה"},
+ {title:"שנים רבות",type:"classic",tag:"קלאסיקה"},
+ {title:"תמיד איתך בכל מקום",type:"stand",tag:"מהיציע"},
+ {title:"רק עוד כמה דקות",type:"stand",tag:"הצעה מהאוהדים"},
+ {title:"איך שראיתי אותך, אני ישר התאהבתי",type:"stand",tag:"מכבי פנאטיקס"}
+];
+const grid=document.getElementById('songsGrid'),query=document.getElementById('search'),filter=document.getElementById('filter'),sort=document.getElementById('sort'),count=document.getElementById('count'),empty=document.getElementById('empty');
+let saved=new Set(JSON.parse(localStorage.getItem('mtaSongsSaved')||'[]'));
+const videoByTitle={
+ "אומרים שהנשמה תמיד מחפשת":"92OqnV8SBfQ", "אין דבר יותר חשוב ממך":"FvOlvO9ny9E", "אין שום דבר שאני אוהב יותר":"6nhbUPez4Hc", "אני אוהב אותך כל כך מכבי":"92SCbkL-baI",
+ "אני לא מבין איך זה קרה":"8owerW_M5ak", "אני צועק בכל העיר":"DycHWxtXDjI", "הכל בשביל מכבי":"Fp5UW2w2deo", "הם אומרים שנדפקתי":"uwIfvlBQoDg", "הנה זה מגיע":"Z06o5QtypNU", "הסיפור שלנו מתחיל":"TN2g-bV7ITk", "התופים נותנים ת׳קצב":"MHG3Lm46ARo", "חבורת משוגעים":"dD75SvR5gug", "כל השבוע מחכה":"HdDqQMM5dck", "כל חיי":"wCOcWgFCa1A",
+ "כל פעם מחדש אני בא אלייך":"8rODzCymevo", "לכל החיים אני שלך":"aNtSJ95CDRc", "לכל מקום שאת צועדת":"_q5x0Y--9ww", "לספר אני הגעתי":"VDFIH_U7Zj8", "מי כמוך באלים (ערב עירוני)":"vxDtOx877xw", "מכבי זה אצלי בלב":"bo2ct6wIQ00", "נמס ממך":"hEMWeyayhEs", "סוף סוף את כאן":"FPtI1cLKqlk", "צהוב כחול":"7tOyTyp05pY", "רוב השעות":"pg3P5lxcbLs", "רכבת לילה לקהיר":"dlE5BY7fykw", "שנים רבות":"-LWbic41YBQ",
+ "איך שראיתי אותך, אני ישר התאהבתי":"tx167OvI1AM"
+};
+document.getElementById('total').textContent=songs.length;
+function render(){let list=songs.filter(s=>s.title.toLocaleLowerCase('he').includes(query.value.trim().toLocaleLowerCase('he'))&&(filter.value==='all'||s.type===filter.value));if(sort.value==='az')list.sort((a,b)=>a.title.localeCompare(b.title,'he'));if(sort.value==='saved')list=list.filter(s=>saved.has(s.title));grid.innerHTML=list.map(s=>`<article class="song"><div class="song-top"><h3>${s.title}</h3></div><span class="era">${s.tag}</span><div class="actions"><button class="listen" data-song="${s.title}" ${videoByTitle[s.title]?'':'disabled'}><span aria-hidden="true">▶</span> ${videoByTitle[s.title]?'נגן באתר':'אין עדיין הקלטה'}</button><button class="heart ${saved.has(s.title)?'saved':''}" data-song="${s.title}" aria-label="${saved.has(s.title)?'הסר מהמועדפים':'שמור במועדפים'}" title="שמירה למועדפים">${saved.has(s.title)?'♥':'♡'}</button><span class="source-tag">מכבי תל אביב</span></div><div class="player" hidden></div></article>`).join('');count.textContent=`${list.length} שירים`;empty.style.display=list.length?'none':'block';document.getElementById('savedCount').textContent=saved.size;grid.querySelectorAll('.heart').forEach(b=>b.addEventListener('click',()=>{const t=b.dataset.song;saved.has(t)?saved.delete(t):saved.add(t);localStorage.setItem('mtaSongsSaved',JSON.stringify([...saved]));render()}));grid.querySelectorAll('.listen:not(:disabled)').forEach(b=>b.addEventListener('click',()=>{const title=b.dataset.song,id=videoByTitle[title],player=b.closest('.song').querySelector('.player');if(!id)return;if(!player.hidden){player.hidden=true;player.innerHTML='';b.innerHTML='<span aria-hidden="true">▶</span> נגן באתר';return}grid.querySelectorAll('.player').forEach(p=>{p.hidden=true;p.innerHTML=''});grid.querySelectorAll('.listen:not(:disabled)').forEach(x=>x.innerHTML='<span aria-hidden="true">▶</span> נגן באתר');player.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="${title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;player.hidden=false;b.innerHTML='<span aria-hidden="true">Ⅱ</span> סגור נגן'}))}
+query.addEventListener('input',render);filter.addEventListener('change',render);sort.addEventListener('change',render);render();
+</script>
+</body>
+</html>

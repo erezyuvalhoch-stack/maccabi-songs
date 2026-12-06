@@ -26,6 +26,27 @@ a{color:inherit}.topbar{height:64px;background:#061638;color:#fff;display:flex;a
 .match-card p{margin:0;color:#667085;font-size:13px}
 .match-card a{display:inline-flex;margin-top:12px;color:#17489d;font-weight:800;font-size:13px;text-underline-offset:3px}
 .match-update{font-size:12px;color:#778195;margin-top:12px}
+.live-panels{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.data-panel{background:#fff;border:1px solid var(--line);border-radius:13px;padding:17px;min-width:0}
+.data-panel h3{font-size:19px;margin:0 0 12px}
+.data-panel h4{font-size:15px;margin:14px 0 6px}
+.data-panel p{margin:0;color:#667085;font-size:13px}
+.data-table-wrap{overflow-x:auto}
+.data-table{width:100%;border-collapse:collapse;font-size:13px;white-space:nowrap}
+.data-table th,.data-table td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:right}
+.data-table th{background:#f3f6fb;color:#475467;font-size:12px}
+.data-table tr.maccabi-row{background:#fff8d8;font-weight:800}
+.match-list{display:grid;gap:8px}
+.match-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}
+.match-row:last-child{border-bottom:0}
+.match-row time{color:#667085;white-space:nowrap}
+.match-score{font-weight:800}
+.match-sub{font-size:12px;color:#667085}
+.scorers{margin-top:10px;font-size:13px;color:#344054}
+.lineup{margin:8px 0 0;line-height:1.9;font-size:14px}
+.source-note{margin-top:14px;font-size:12px;color:#667085}
+.source-note a{color:#17489d}
+@media(max-width:750px){.live-panels{grid-template-columns:1fr}}
 @media(max-width:850px){.match-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.matchday{padding:0 16px;margin-top:24px}.match-head{align-items:flex-start;flex-direction:column}.match-grid{grid-template-columns:1fr}.match-card{min-height:0}}
 .empty{display:none;text-align:center;background:white;border:1px dashed #cbd3df;border-radius:13px;padding:35px;color:var(--muted);grid-column:1/-1}.empty b{display:block;color:var(--ink);font-size:18px;margin-bottom:5px}
@@ -39,16 +60,52 @@ a{color:inherit}.topbar{height:64px;background:#061638;color:#fff;display:flex;a
 <main>
 <section class="hero"><div class="hero-inner"><div class="eyebrow">צהוב עולה · מאז ומתמיד</div><h1>השירים שלנו.<br><span>הקול של מכבי.</span></h1><p>אוסף שירי היציע של מכבי תל אביב — הקלאסיקות, השירים שמלווים אותנו והשירים החדשים. בחרו שיר והמשיכו להאזנה.</p><div class="hero-bottom"><a class="hero-btn" href="#songs">לכל השירים <span aria-hidden="true">↓</span></a><a class="ghost" href="https://www.maccabi-tlv.co.il/המועדון/על-המועדון/שירים-מהיציע/" target="_blank" rel="noreferrer">לארכיון הרשמי של המועדון ↗</a></div></div></section>
 <section id="matchday" class="matchday" aria-labelledby="matchday-title">
-<div class="match-head"><div><h2 id="matchday-title">מכבי עכשיו</h2><p>משחקים, תוצאות ונתוני הקבוצה הבוגרת</p></div><span class="match-update">הנתונים באתר עודכנו: 6 בדצמבר 2026</span></div>
+<div class="match-head"><div><h2 id="matchday-title">מכבי עכשיו</h2><p>נתוני הקבוצה הבוגרת בכדורגל — הכל מוצג כאן בעמוד</p></div><span class="match-update">עודכן: 6 בדצמבר 2026</span></div>
 <div class="match-grid">
-<article class="match-card"><span class="label">המשחק האחרון</span><strong>מכבי תל אביב 2–0 עירוני טבריה</strong><p>5 בדצמבר 2026 · בלומפילד</p><a href="https://www.maccabi-tlv.co.il/משחקים-ותוצאות/הקבוצה-הבוגרת/תוצאות/" target="_blank" rel="noreferrer">לכל התוצאות ↗</a></article>
-<article class="match-card"><span class="label">המשחק הבא</span><strong>מכבי תל אביב – הפועל ירושלים</strong><p>12 בדצמבר 2026 · 19:00 · בלומפילד</p><a href="https://www.maccabi-tlv.co.il/משחקים-ותוצאות/הקבוצה-הבוגרת/לוח-משחקים/" target="_blank" rel="noreferrer">לוח המשחקים המלא ↗</a></article>
-<article class="match-card"><span class="label">ליגת WINNER</span><strong>מקום 1 · 33 נקודות</strong><p>אחרי 13 מחזורים · 39 שערי זכות</p><a href="https://tavla.live/ligat-haal/tavla" target="_blank" rel="noreferrer">טבלת הליגה המעודכנת ↗</a></article>
-<article class="match-card"><span class="label">מלך השערים של מכבי בליגה</span><strong>דור פרץ · 12 שערים</strong><p>עונת 2026/27</p><a href="https://sports.walla.co.il/stats?leagueId=2913&stat=3" target="_blank" rel="noreferrer">טבלת הכובשים המעודכנת ↗</a></article>
-<article class="match-card"><span class="label">הרכבים</span><strong>הרכב למשחק האחרון</strong><p>פרטי המשחק וההרכבים באתר המועדון</p><a href="https://www.maccabi-tlv.co.il/match/2026-12-מכבי-תל-אביב-2/" target="_blank" rel="noreferrer">לפרטי המשחק ↗</a></article>
-<article class="match-card"><span class="label">סגל וסטטיסטיקות</span><strong>שחקני הקבוצה הבוגרת</strong><p>סגל ונתוני שחקנים באתר הרשמי</p><a href="https://www.maccabi-tlv.co.il/הקבוצות/קבוצה-בוגרת/" target="_blank" rel="noreferrer">לסגל ולנתונים ↗</a></article>
-<article class="match-card"><span class="label">חדשות ושירים חדשים</span><strong>מה חדש במכבי?</strong><p>חדשות ועדכונים מהאתר הרשמי</p><a href="https://www.maccabi-tlv.co.il/חדשות/" target="_blank" rel="noreferrer">לחדשות המועדון ↗</a></article>
-<article class="match-card"><span class="label">ארכיון שירי היציע</span><strong>שירים מכל התקופות</strong><p>קטלוג שירים והקלטות</p><a href="https://www.maccabipedia.co.il/קטגוריה:שירים" target="_blank" rel="noreferrer">לארכיון השירים ↗</a></article>
+<article class="match-card"><span class="label">המשחק האחרון</span><strong>מכבי תל אביב 2–0 עירוני טבריה</strong><p>5 בדצמבר · בלומפילד · קמארה (33׳), דור פרץ (79׳ פ׳)</p></article>
+<article class="match-card"><span class="label">המשחק הבא</span><strong>מכבי תל אביב – הפועל ירושלים</strong><p>12 בדצמבר · 19:00 · בלומפילד</p></article>
+<article class="match-card"><span class="label">מיקום בליגה</span><strong>מקום 1 · 33 נקודות</strong><p>13 משחקים · 10 ניצחונות · 3 תיקו · ללא הפסד</p></article>
+<article class="match-card"><span class="label">מלך השערים</span><strong>דור פרץ · 12 בליגה</strong><p>18 שערים בכל המסגרות</p></article>
+</div>
+<div class="live-panels">
+<section class="data-panel" aria-labelledby="fixtures-title"><h3 id="fixtures-title">משחקים קרובים</h3><div class="match-list">
+<div class="match-row"><div><strong>מכבי תל אביב – הפועל ירושלים</strong><div class="match-sub">ליגת WINNER · בלומפילד</div></div><time>12.12 · 19:00</time></div>
+<div class="match-row"><div><strong>מכבי תל אביב – מכבי חיפה</strong><div class="match-sub">ליגת WINNER · סמי עופר</div></div><time>21.12 · 20:30</time></div>
+<div class="match-row"><div><strong>מכבי תל אביב – הפועל תל אביב</strong><div class="match-sub">גביע המדינה · בלומפילד</div></div><time>26.12 · 20:00</time></div>
+<div class="match-row"><div><strong>מכבי תל אביב – הפועל באר שבע</strong><div class="match-sub">ליגת WINNER · בלומפילד</div></div><time>30.12 · 20:30</time></div>
+<div class="match-row"><div><strong>הפועל תל אביב – מכבי תל אביב</strong><div class="match-sub">ליגת WINNER · בלומפילד</div></div><time>04.01 · 20:30</time></div>
+<div class="match-row"><div><strong>מכבי תל אביב – מכבי נתניה</strong><div class="match-sub">ליגת WINNER</div></div><time>09.01 · מועד לא סופי</time></div>
+</div><h4>תוצאות אחרונות</h4><div class="match-list">
+<div class="match-row"><div><strong>מכבי תל אביב – עירוני טבריה</strong><div class="match-sub">ליגת WINNER · 05.12</div></div><span class="match-score">2–0</span></div>
+<div class="match-row"><div><strong>עירוני קריית שמונה – מכבי תל אביב</strong><div class="match-sub">ליגת WINNER · 01.12</div></div><span class="match-score">1–3</span></div>
+<div class="match-row"><div><strong>מכבי תל אביב – הפועל פתח תקווה</strong><div class="match-sub">ליגת WINNER · 28.11</div></div><span class="match-score">3–1</span></div>
+<div class="match-row"><div><strong>מכבי תל אביב – מכבי פתח תקווה</strong><div class="match-sub">ליגת WINNER · 06.11</div></div><span class="match-score">2–2</span></div>
+<div class="match-row"><div><strong>הפועל רמת גן – מכבי תל אביב</strong><div class="match-sub">ליגת WINNER · 02.11</div></div><span class="match-score">0–5</span></div>
+</div></section>
+<section class="data-panel" aria-labelledby="table-title"><h3 id="table-title">טבלת ליגת WINNER</h3><p>אחרי 13 מחזורים · מכבי ראשונה עם 33 נקודות</p><div class="data-table-wrap"><table class="data-table"><thead><tr><th>#</th><th>קבוצה</th><th>מש׳</th><th>נ׳</th><th>ת׳</th><th>ה׳</th><th>שערים</th><th>הפרש</th><th>נק׳</th></tr></thead><tbody>
+<tr class="maccabi-row"><td>1</td><td>מכבי תל אביב</td><td>13</td><td>10</td><td>3</td><td>0</td><td>39:12</td><td>+27</td><td>33</td></tr>
+<tr><td>2</td><td>הפועל תל אביב</td><td>12</td><td>9</td><td>1</td><td>2</td><td>26:9</td><td>+17</td><td>28</td></tr>
+<tr><td>3</td><td>הפועל באר שבע</td><td>12</td><td>7</td><td>2</td><td>3</td><td>22:17</td><td>+5</td><td>23</td></tr>
+<tr><td>4</td><td>בית״ר ירושלים</td><td>12</td><td>6</td><td>4</td><td>2</td><td>19:14</td><td>+5</td><td>22</td></tr>
+<tr><td>5</td><td>מכבי חיפה</td><td>13</td><td>7</td><td>1</td><td>5</td><td>25:23</td><td>+2</td><td>22</td></tr>
+<tr><td>6</td><td>מכבי נתניה</td><td>12</td><td>5</td><td>4</td><td>3</td><td>21:13</td><td>+8</td><td>19</td></tr>
+<tr><td>7</td><td>בני סכנין</td><td>12</td><td>4</td><td>5</td><td>3</td><td>9:8</td><td>+1</td><td>17</td></tr>
+<tr><td>8</td><td>הפועל חיפה</td><td>13</td><td>4</td><td>4</td><td>5</td><td>16:22</td><td>−6</td><td>16</td></tr>
+<tr><td>9</td><td>מכבי פתח תקווה</td><td>12</td><td>4</td><td>2</td><td>6</td><td>19:24</td><td>−5</td><td>14</td></tr>
+<tr><td>10</td><td>הפועל ירושלים</td><td>13</td><td>2</td><td>4</td><td>7</td><td>18:28</td><td>−10</td><td>10</td></tr>
+<tr><td>11</td><td>הפועל רמת גן</td><td>13</td><td>3</td><td>1</td><td>9</td><td>9:23</td><td>−14</td><td>10</td></tr>
+<tr><td>12</td><td>עירוני קריית שמונה</td><td>13</td><td>2</td><td>2</td><td>9</td><td>10:21</td><td>−11</td><td>8</td></tr>
+<tr><td>13</td><td>הפועל פתח תקווה</td><td>13</td><td>2</td><td>2</td><td>9</td><td>7:21</td><td>−14</td><td>8</td></tr>
+<tr><td>14</td><td>עירוני טבריה</td><td>13</td><td>3</td><td>5</td><td>5</td><td>12:17</td><td>−5</td><td>5</td></tr>
+</tbody></table></div>
+<h4>מלך השערים של מכבי בכל המסגרות</h4><div class="match-list">
+<div class="match-row"><span>דור פרץ</span><strong>18 שערים</strong></div>
+<div class="match-row"><span>אסטר סוקלר</span><strong>8 שערים</strong></div>
+<div class="match-row"><span>אלעד מדמון</span><strong>4 שערים</strong></div>
+<div class="match-row"><span>הליו וארלה · אושר דוידה · שגיב יחזקאל</span><strong>3 שערים כל אחד</strong></div>
+</div></section>
+<section class="data-panel"><h3>ההרכב במשחק האחרון</h3><p>נגד עירוני טבריה · 5 בדצמבר 2026</p><p class="lineup"><strong>אופק מליקה</strong>; ג׳יימס טברנייר, מוחמד עלי קמארה, רז שלמה, שגיב יחזקאל; איסוף סיסוקו, איתמר נוי, דור פרץ; הישאם לאיוס, הליו וארלה, אסטר סוקלר.</p><p class="scorers">כבשו: מוחמד עלי קמארה (33׳), דור פרץ (79׳, פנדל). הורחק: אופק מליקה (39׳).</p><h4>מחליפים שנכנסו</h4><p>אושר דוידה, רועי משפתי, דן גלזר ונועם בן הרוש.</p></section>
+<section class="data-panel"><h3>שירים וחדשות מכבי</h3><p>השירים וההקלטות נמצאים בחלק העליון של אותו עמוד. לעדכוני שירים חדשים וחדשות הקבוצה נבדקים המקורות הרשמיים של המועדון וארכיון השירים.</p><p class="source-note">מקורות: <a href="https://www.maccabi-tlv.co.il/משחקים-ותוצאות/" target="_blank" rel="noreferrer">אתר מכבי</a> · <a href="https://www.football.org.il/leagues/games/game/?game_id=1120650&season_id=-1" target="_blank" rel="noreferrer">התאחדות לכדורגל</a> · <a href="https://tavla.live/ligat-haal/tavla" target="_blank" rel="noreferrer">טבלת הליגה</a> · <a href="https://www.maccabi-tlv.co.il/הקבוצות/קבוצה-בוגרת/stats/" target="_blank" rel="noreferrer">סטטיסטיקות מכבי</a></p></section>
 </div></section>
 <div class="wrap"><section class="stats" aria-label="על האוסף"><div class="stat"><strong id="total">27</strong><span>שירים באוסף</span></div><div class="stat"><strong>צהוב כחול</strong><span>הצבעים שלנו, הקול שלנו</span></div><div class="stat"><strong id="savedCount">0</strong><span>שירים ששמרת</span></div></section>
 <section id="songs"><div class="section-head"><div><h2>ספר השירים</h2><p>מחפשים שיר מסוים? אפשר לחפש לפי שם או לסנן לפי סוג.</p></div></div><div class="controls"><label class="searchbox"><span class="searchicon" aria-hidden="true">⌕</span><input id="search" type="search" placeholder="חיפוש שיר..." aria-label="חיפוש שיר"></label><select id="filter" class="select" aria-label="סינון לפי סוג"><option value="all">כל השירים</option><option value="classic">קלאסיקות</option><option value="stand">מהיציע</option><option value="anthem">המנונים</option></select><select id="sort" class="select" aria-label="מיון שירים"><option value="default">סדר האוסף</option><option value="az">א׳ עד ת׳</option><option value="saved">השמורים שלי</option></select><span class="count" id="count"></span></div><div class="songs" id="songsGrid" aria-live="polite"></div><div class="empty" id="empty"><b>לא מצאנו את השיר</b>נסו מילה אחרת או בחרו סינון אחר.</div></section>
